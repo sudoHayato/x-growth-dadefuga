@@ -9,7 +9,7 @@ In scope:
 Out of scope (keep these private, never commit them here):
 
 - Raw reply logs, spreadsheets or CSVs that include other people's handles, private threads, or friends' accounts
-- Draft queues, unpublished text, or approval chatter
+- Unpublished ideas, working notes, or private discussion about posts
 - Credentials, API materials, environment values, or local file paths
 - Anything about activity outside this public X-growth work
 

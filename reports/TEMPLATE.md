@@ -29,7 +29,7 @@ One change for next week: [ONE SPECIFIC CHANGE].
 For each item: the proof, the correction, and what to watch. Order by impact.
 
 1. Cadence (originals posted, gaps)
-2. Approval queue (drafts waiting or expired)
+2. Ideas waiting to be written, or expired event-tied topics
 3. Profile (pinned post and bio still showing the work of the account?)
 4. Reply timing (freshness, reply count on the target post, result vs reply median of 41)
 5. Niche focus (off-niche posts or noise)
