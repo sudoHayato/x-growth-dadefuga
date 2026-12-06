@@ -2,14 +2,14 @@
 
 Latest snapshot of the bots and routines behind the growth of @dadefuga_. Research suggests ideas, angles and sources. The account holder writes every post and reply.
 
-Updated: 2026-12-06 22:10 (Lisbon)
+Updated: 2026-12-06 23:35 (Lisbon)
 
 ```
 GROK BOT HQ — @dadefuga_
 Uso semanal: 10,8% do limite (partilhado) · Reseta em 1d (ter 8 dez, 09:05)
 
 CONTENT / GROWTH
-● X Growth Manager        Ativo · rotinas de replies reativadas
+● X Growth Manager        Ativo · playbook atualizado (fio Denche, 6 dez)
 ● Relatório semanal       Ativa · seg 10:00 · próximo 7 dez
 ● Lote de replies         Ativa · dias úteis 09:30 · máx. 3 ideias · próximo 7 dez
 ● Radar de replies        Ativa · todos os dias 12:15 · máx. 1 ideia · próximo 7 dez
