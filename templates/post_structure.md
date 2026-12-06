@@ -1,6 +1,6 @@
 # Post structure
 
-Use this for original posts on @dadefuga_. Approve the exact text before anything is published. Re-check every source on the day.
+Use this structure when writing original posts on @dadefuga_. Re-check every source on the day of publication.
 
 ## Layout
 
@@ -31,6 +31,6 @@ A short post can skip the list and go hook, one or two lines, then the question.
 - No politics, no financial advice, no result promises, no price calls.
 - No "bookmark this", "follow me", "like if", or any other engagement request. The reason to save or reply has to come from the content.
 - The closing question is a question, not an instruction.
-- Voice: short, plain, truthful, educational. If a draft sounds too polished, rewrite it.
+- Voice: short, plain, truthful, educational. If a line sounds too polished, rewrite it.
 
 See `examples/posts.md` for short and long examples with sources.

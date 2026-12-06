@@ -1,6 +1,6 @@
 # Playbook de crescimento @dadefuga_ (dezembro 2026)
 
-Data: 6 de dezembro de 2026. Documento de trabalho. Nada neste repositório é publicado automaticamente.
+Data: 6 de dezembro de 2026. Documento de trabalho. Nada neste repositório é publicado automaticamente. A pesquisa sugere ideias, ângulos e fontes. A pessoa escreve os posts e replies à sua maneira. Ninguém publica pela conta.
 
 ---
 
@@ -59,8 +59,8 @@ Discrepâncias a conferir no Creator Studio:
 
 **Riscos a decidir caso a caso:**
 
-1. "Created or posted using automated means" é ambíguo. O fluxo deste playbook é: um rascunho é preparado, a pessoa aprova o texto exato, e a publicação pode sair pela API oficial ou à mão. Não está claro como a X interpreta o primeiro caminho. A mitigação mais segura é publicar à mão a partir do rascunho aprovado.
-2. Articles sobre "como cresci com um Grok Bot" podem ser lidos como conteúdo de monetização. Para impressões qualificadas, o Article deve ter valor próprio do nicho (DeFi, fact-check). Por isso o Article B, em `examples/article_B_fact_check.md`, é o mais seguro.
+1. "Created or posted using automated means" é ambíguo. O fluxo deste playbook é: são sugeridas ideias, ângulos e fontes; a pessoa escreve o post à sua maneira; e a publicação pode sair pela API oficial ou à mão. Não está claro como a X interpreta o primeiro caminho. A mitigação mais segura é publicar à mão.
+2. Articles focados numa ferramenta de crescimento, ou só em monetização, podem ser lidos como conteúdo de monetização. Para impressões qualificadas, o Article deve ter valor próprio do nicho (DeFi, fact-check). Por isso o Article B, em `examples/article_B_fact_check.md`, é o mais seguro.
 3. Estado em dezembro de 2026: 1.573 seguidores, seguidores verificados por preencher (só no Creator Studio), cerca de 2.326 impressões de originais em 90 dias contra 500.000 exigidas. A candidatura não é realista a curto prazo. O objetivo é construir a base, não prometer uma data.
 
 ---
@@ -69,7 +69,7 @@ Discrepâncias a conferir no Creator Studio:
 
 ### 2.1 Article com números reais
 
-O Article segue um arco claro: título honesto, um post de partilha curto, abertura com um antes e um depois datados, uma nota de honestidade no início, o ponto de partida (incluindo o que não funcionou), o brief dado ao bot, uma tabela dia a dia com números reais, o que o bot faz hoje, uma lista de passos que se possa reler, e um fecho com uma pergunta. Ligação: https://x.com/miguelrodrov/status/2129228914845266096
+O Article lido segue um arco claro: título honesto, um post de partilha curto, abertura com um antes e um depois datados, uma nota de honestidade no início, o ponto de partida (incluindo o que não funcionou), o brief que o autor descreveu, uma tabela dia a dia com números reais, o apoio de pesquisa que o autor descreveu, uma lista de passos que se possa reler, e um fecho com uma pergunta. Ligação: https://x.com/miguelrodrov/status/2129228914845266096
 
 Manter:
 
@@ -79,7 +79,7 @@ Manter:
 - Uma secção sobre o que não funcionou. Isto dá credibilidade enquanto a conta ainda não tem um resultado grande.
 - Tabela dia a dia.
 - Lista final de passos úteis (o motivo natural para guardar o texto).
-- Voz própria. Se o rascunho parecer demasiado polido, reescrever.
+- Voz própria. Se uma linha parecer demasiado polida, reescrever.
 
 Deixar cair:
 
@@ -187,7 +187,7 @@ Cada ponto indica o que é medido (M) e o que é inferência (I).
 | # | Problema | Prova | Correção |
 |---|---|---|---|
 | 1 | **Cadência colapsou depois de um pico** | M: 15 originais em 4 dias (2 a 5 nov), depois 3 em 31 dias. I: sem ritmo, o alcance não acumula. | 1 post original por dia útil, em vez de vários num dia e nenhum durante semanas. Meta realista: 5 por semana. Prova a vigiar: posts por semana. |
-| 2 | **A fila de aprovações encalha** | M: havia vários rascunhos de início de dezembro por publicar, e rascunhos de dias anteriores acabaram por não sair. I: o gargalo é o passo humano, não a produção. | Menos rascunhos, melhores. 1 post por dia para aprovar, não 3. Rascunhos ligados a um evento caducam em 48 h. |
+| 2 | **As ideias acumulam-se e não saem** | M: havia vários temas de início de dezembro por escrever, e ideias de dias anteriores acabaram por não sair. I: o gargalo é a escrita, não a pesquisa. | Menos ideias, melhores. 1 ideia de post por dia, não 3. Ideias ligadas a um evento caducam em 48 h. |
 | 3 | **O perfil não mostra o trabalho da conta** | M: o post fixado e a bio, em dezembro de 2026, punham um produto à frente do fact-check. I: quem chega ao perfil vê um produto antes de ver o que a conta faz. | Fixar um post de fact-check ou um explicador. Ajustar a bio para descrever o conteúdo. Isto leva poucos minutos. |
 | 4 | **Replies a contas grandes chegam tarde ou sem gancho** | M: replies a OpenAI, Solana, Opentensor e HyperliquidX tiveram 29, 19, 11 e 2 impressões. Replies em fios da comunidade tiveram muito mais alcance. I: um reply tardio num post que já tem dezenas ou centenas de respostas fica enterrado. | Prioridade a posts com menos de 45 minutos e menos de 60 replies (de preferência menos de 30 min e 50 replies). Máximo 3 por lote. Uma pergunta específica no fim. |
 | 5 | **Pouco alcance onde conta, e algum ruído fora do nicho** | M: 2.326 impressões em 90 dias nos originais. Houve também alguns reposts fora do nicho. I: o ruído de tema dilui o que a conta associa no algoritmo, e o programa exige conteúdo original. | Manter o nicho (crypto, DeFi, IA). Rever conteúdo antigo fora do nicho é uma decisão da conta. Conferir no Creator Studio quantos seguidores são verificados. |
@@ -206,7 +206,7 @@ O template completo está em `templates/post_structure.md`. Regras fixas: sem po
 
 Fazer 3 hooks e ficar com o melhor. Não repetir o mesmo tema ou a mesma formulação no mesmo dia.
 
-Dois exemplos curtos, com fontes, estão em `examples/posts.md`. Antes de publicar qualquer um: voltar a verificar a fonte no momento, e aprovar o texto exato.
+Dois exemplos curtos, com fontes, estão em `examples/posts.md`. São estruturas para a pessoa seguir ao escrever, não texto para copiar sem rever. Antes de publicar: voltar a verificar a fonte no momento.
 
 ---
 
@@ -220,15 +220,15 @@ Dois exemplos curtos, com fontes, estão em `examples/posts.md`. Antes de public
 
 | Papel | Responsabilidade | Fala com a pessoa? |
 |---|---|---|
-| 1. **Gestor de crescimento** | Único interlocutor. Escolhe até 3 replies e 1 post, faz o triplo fact-check, aplica as regras, entrega para aprovação, e faz o relatório semanal. | Sim, só quando é pedido, ou no relatório semanal se esse relatório estiver autorizado |
-| 2. **Bot de tendências** | Recolhe narrativas e sentimento do nicho (crypto, DeFi, Aave, Bittensor, Solana, Hyperliquid, IA). Deixa um ficheiro curto por dia, fora deste repositório público, com poucos itens, ligações e hora. Não cria posts nem replies. | Não |
+| 1. **Gestor de crescimento** | Único interlocutor. Sugere ideias, ângulos e fontes para até 3 replies e 1 post, faz o triplo fact-check, aplica as regras, e faz o relatório semanal. A pessoa escreve os posts à sua maneira. | Sim, só quando é pedido, ou no relatório semanal se esse relatório estiver autorizado |
+| 2. **Bot de tendências** | Recolhe narrativas e sentimento do nicho (crypto, DeFi, Aave, Bittensor, Solana, Hyperliquid, IA). Deixa um ficheiro curto por dia, fora deste repositório público, com poucos itens, ligações e hora. Não escreve posts nem replies. Só deixa ideias e ligações. | Não |
 | 3. **Analista de métricas** (opcional, só depois de 4 semanas de dados) | Uma vez por semana: puxa métricas dos posts, compara com a mediana da conta, e deixa um resumo para o gestor de crescimento incluir no relatório. | Não |
 
 Não criar já o terceiro papel: com 3 originais em 30 dias não há dados que o justifiquem. O relatório semanal chega para as primeiras 4 semanas.
 
-Não é preciso um laboratório de hooks à parte (os hooks fazem-se no próprio rascunho, em 3 versões), nem um radar de replies separado (o bot de tendências encontra, o gestor de crescimento escolhe). Este playbook cobre a estratégia.
+Não é preciso um laboratório de hooks à parte (os hooks fazem-se ao escrever o post, em 3 versões), nem um radar de replies separado (o bot de tendências encontra, o gestor de crescimento escolhe o ângulo). Este playbook cobre a estratégia.
 
-Regras da equipa: nenhum rascunho é publicado sem aprovação do texto exato. Só o gestor de crescimento envia mensagem. Se o bot de tendências não puder deixar um ficheiro partilhado, o gestor pede um resumo e isso conta como uso extra.
+Regras da equipa: a pessoa escreve todos os posts e replies à sua maneira. Ninguém publica pela conta. Só o gestor de crescimento envia mensagem. Se o bot de tendências não puder deixar um ficheiro partilhado, o gestor pede um resumo e isso conta como uso extra.
 
 ---
 
@@ -239,13 +239,13 @@ Os textos completos, com espaços para números reais, estão em:
 - `examples/article_A_week1_numbers.md` (mais próximo da estrutura do Article lido; arrisca ser lido como conteúdo de monetização)
 - `examples/article_B_fact_check.md` (valor próprio do nicho; o mais seguro para o programa)
 
-Substituir todos os placeholders por números puxados da X ou do Creator Studio. Se um número não existir, deixar a lacuna visível. Sem emojis, sem hashtags, sem promessas.
+Substituir todos os placeholders por números puxados da X ou do Creator Studio. Se um número não existir, deixar a lacuna visível. Sem emojis, sem hashtags, sem promessas. A pessoa escreve o texto final.
 
 ---
 
 ## 8. Melhorias de rotina (texto para adaptar)
 
-Contexto: a conta prefere poucas mensagens. As rotinas devem deixar o resultado num ficheiro e não enviar mensagem, exceto o relatório semanal se estiver autorizado. Regras comuns: nada é publicado sem aprovação, só a API oficial ou publicação à mão, sem emojis, sem ponto e vírgula, sem travessões, sem hashtags, sem domínio de projeto por extenso, sem política, sem aconselhamento.
+Contexto: a conta prefere poucas mensagens. As rotinas devem deixar o resultado num ficheiro e não enviar mensagem, exceto o relatório semanal se estiver autorizado. Regras comuns: a pessoa escreve os posts, ninguém publica pela conta, só a API oficial ou publicação à mão, sem emojis, sem ponto e vírgula, sem travessões, sem hashtags, sem domínio de projeto por extenso, sem política, sem aconselhamento.
 
 ### 8.1 Lote de replies
 
@@ -254,7 +254,7 @@ Reduzir a um lote por dia útil (por exemplo de manhã), ou manter só como prep
 1. Máximo 3 posts por lote. Só posts com menos de 45 minutos e menos de 60 replies. Prioridade ao nicho (crypto, DeFi, Aave, Bittensor, Solana, Hyperliquid, IA). Sem replies em massa.
 2. Cada reply acrescenta um facto verificado, um risco concreto ou uma pergunta específica. Termina com uma pergunta, não com um pedido de engagement.
 3. Triplo fact-check antes de incluir qualquer número. Sem fonte verificável, o reply é só uma pergunta.
-4. O lote apresentado à pessoa inclui, para cada reply, a ligação do post, o texto num bloco de código, e a ligação para responder.
+4. O lote apresentado à pessoa inclui, para cada reply, a ligação do post, um ângulo sugerido, as fontes, e o que a pessoa pode acrescentar. O texto do reply é escrito pela pessoa.
 5. Não enviar mensagem sem pedido. Guardar o lote fora deste repositório público.
 6. Depois de um reply publicado, ao fim de cerca de 48 h, comparar impressões, likes e replies com a mediana de replies da conta (41 impressões na amostra de dezembro de 2026).
 
@@ -278,16 +278,16 @@ O destino público dos relatórios é `reports/weekly_YYYY-MM-DD.md`, a partir d
 
 ### 8.4 Pesquisa de um tema recorrente do nicho
 
-Saída: 1 ideia de post original com um dado verificado (pelo menos 2 fontes, uma primária) e 2 candidatos a reply a posts recentes das contas oficiais desse tema. Formato: hook de uma linha com facto e data, corpo curto, pergunta específica. Máximo 280 caracteres, ou uma lista curta se for um texto para reler. Não repetir temas já publicados (consultar `logs/posts_published.md`). Sem preços, previsões ou aconselhamento. Guardar o trabalho de pesquisa fora deste repositório. Só reativar se couber no orçamento de uso.
+Saída: 1 ideia de post original (ângulo e um dado verificado, com pelo menos 2 fontes, uma primária) e 2 candidatos a reply a posts recentes das contas oficiais desse tema, cada um com ângulo e fontes. A estrutura a seguir ao escrever: hook de uma linha com facto e data, corpo curto, pergunta específica. Máximo 280 caracteres, ou uma lista curta se for um texto para reler. A pessoa escreve o texto à sua maneira. Não repetir temas já publicados (consultar `logs/posts_published.md`). Sem preços, previsões ou aconselhamento. Guardar o trabalho de pesquisa fora deste repositório. Só reativar se couber no orçamento de uso.
 
 ### 8.5 Faz sentido um briefing diário automático?
 
-Resposta curta: **não, como mensagem automática.** Gera uso mesmo quando os rascunhos não são aproveitados. O modelo certo é pedir um check (3 replies e 1 post) quando houver tempo para aprovar.
+Resposta curta: **não, como mensagem automática.** Gera uso mesmo quando as ideias não são aproveitadas. O modelo certo é pedir um check (ideias para 3 replies e 1 post) quando houver tempo para escrever.
 
 Opções, se se quiser reduzir atrito:
 
 - **Opção 1 (recomendada, zero mensagens automáticas):** pedido a pedido. Uma preparação silenciosa só ajuda se o bot de tendências já tiver deixado o ficheiro do dia.
-- **Opção 2 (só com autorização explícita):** um briefing em dias úteis, com 3 replies e 1 post, a caducar em 24 h. Se não houver resposta em 2 dias seguidos, a rotina pausa-se.
+- **Opção 2 (só com autorização explícita):** um briefing em dias úteis, com ideias para 3 replies e 1 post, a caducar em 24 h. Se não houver resposta em 2 dias seguidos, a rotina pausa-se.
 - **Opção 3:** o mesmo briefing só 3 vezes por semana, para poupar uso.
 
 ---
@@ -298,6 +298,6 @@ Opções, se se quiser reduzir atrito:
 2. Trocar o post fixado por um de fact-check, e ajustar a bio para descrever o conteúdo da conta.
 3. Decidir entre pedido a pedido (recomendado) e um briefing em dias escolhidos.
 4. Aplicar os textos da secção 8 só depois de uma decisão explícita. Este documento não altera rotinas por si.
-5. Rever rascunhos ainda úteis (temas de início de dezembro: plano pós-quântico da Solana, entrada da Anthropic no Nasdaq-100, Copilot Fusion, ações tokenizadas na Solana). Textos ligados a um evento caducam depressa.
+5. Rever temas ainda úteis (início de dezembro: plano pós-quântico da Solana, entrada da Anthropic no Nasdaq-100, Copilot Fusion, ações tokenizadas na Solana). Ideias ligadas a um evento caducam depressa.
 
 Ver também `templates/`, `checklists/fact_check.md` e `examples/`.

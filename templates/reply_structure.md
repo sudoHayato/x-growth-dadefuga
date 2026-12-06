@@ -1,6 +1,6 @@
 # Reply structure
 
-Use this when preparing replies for @dadefuga_. Approve the exact text before anything is published.
+Use this structure when writing replies on @dadefuga_. The account holder writes the reply in their own way.
 
 ## Selection
 
@@ -14,17 +14,17 @@ Use this when preparing replies for @dadefuga_. Approve the exact text before an
 - Add one verified fact the thread does not already have, or ask one specific question.
 - 1 or 2 sentences. No flattery, no "great post", no engagement requests.
 - End with a concrete question when that is the point, not with a request to like or follow.
-- Triple fact-check any number. Name the source when presenting the draft. If the fact cannot be confirmed, the reply is only a question.
+- Triple fact-check any number. Name the source when suggesting the angle. If the fact cannot be confirmed, the reply is only a question.
 
-## How a draft is presented
+## How a reply idea is presented
 
 For each candidate, show:
 
 1. The link to the post being replied to.
-2. The reply text in a code block.
-3. The compose link to post it by hand.
+2. A suggested angle, and the sources behind it.
+3. What the reply could add (a fact, a risk, or a specific question).
 
-Nothing is published without approval of the exact text.
+The account holder writes the reply text. Nothing is published on their behalf.
 
 ## After it is posted
 
