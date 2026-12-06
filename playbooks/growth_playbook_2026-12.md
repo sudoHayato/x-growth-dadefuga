@@ -6,7 +6,7 @@ Data: 6 de dezembro de 2026. Documento de trabalho. Nada neste repositório é p
 
 ## 0. O que foi lido
 
-Quatro posts públicos sobre crescimento no X, lidos em 6 de dezembro de 2026. As táticas abaixo estão resumidas por palavras próprias. Os números de alcance de cada post são os que a API mostrava nesse dia. Resultados auto-reportados pelos autores não foram verificados de forma independente.
+Cinco posts públicos sobre crescimento no X, lidos em 6 de dezembro de 2026. As táticas abaixo estão resumidas por palavras próprias. Os números de alcance de cada post são os que a API mostrava nesse dia. Resultados auto-reportados pelos autores não foram verificados de forma independente.
 
 | Fonte | Ligação | Notas |
 |---|---|---|
@@ -14,6 +14,7 @@ Quatro posts públicos sobre crescimento no X, lidos em 6 de dezembro de 2026. A
 | Setup com vários bots especializados, nenhum a publicar | https://x.com/TTrimoreau/status/2129470897136255011 | O detalhe estava numa imagem, não num Article. Números de payout e de seguidores são auto-reportados. |
 | Auditoria de problemas da conta em 7 dias | https://x.com/Denche2005/status/2129610568537395653 | O prompt de auditoria estava numa imagem. |
 | Estrutura de posts pensada para serem guardados e respondidos | https://x.com/Denche2005/status/2129480964267008098 | Post longo lido na íntegra. A cifra de impressões em 69 dias é auto-reportada. |
+| Thread de 12 pontos (0 a 10k seguidores em 70 dias, auto-reportado) | https://x.com/Denche2005/status/2129674489374064734 | Thread lida na íntegra (raiz e 12 self-replies). A cifra de seguidores em 70 dias e os ganhos mencionados no perfil são auto-reportados. |
 
 Alegações sobre pesos exatos do algoritmo da X (likes, replies, bookmarks, mutes) não foram verificadas. Tratam-se como hipótese, não como facto.
 
@@ -137,6 +138,35 @@ Deixar cair:
 
 O template correspondente está em `templates/post_structure.md`.
 
+
+### 2.5 Thread de 12 pontos (6 dez)
+
+Fonte: https://x.com/Denche2005/status/2129674489374064734 (lida na íntegra: post raiz e os 12 pontos em self-replies, 6 dez 2026). O crescimento de 0 a 10.000 seguidores em 70 dias, e os ganhos que o autor menciona, são auto-reportados e não foram verificados.
+
+O fio repete muita coisa já coberta nas secções 2.3 e 2.4: um nicho só, escrever o que se acompanha de perto, os pesos do algoritmo como hipótese, bookmarks à frente de likes, formatos de outros nichos, pesquisa à parte e escrita humana, e o caminho para as payouts. Abaixo ficam só as táticas novas, concretas, e o que se deixa de fora.
+
+**O que se incorpora**
+
+1. Três hooks por ideia de post (ponto 4 do fio). O fio pede 10 hooks e 1 publicado. Para posts curtos e com fact-check, 10 é excesso. Cada ideia de post original passa a trazer 3 hooks alternativos, todos com um facto já verificado. A pessoa escolhe um ou reescreve. As ideias e as fontes são sugeridas. A pessoa escreve o post à sua maneira.
+
+2. Uma fonte visual por ideia, quando ajudar (ponto 8). O fio diz que gráficos, infográficos e screenshots é o que as pessoas guardam e reenviam, e que texto sozinho raramente chega lá. Se um gráfico ou um print oficial acrescentar informação (datas, um quadro, um anúncio), a ideia indica uma fonte pública e o que o visual mostra. A pessoa anexa o ficheiro. Sem URL no texto do post. Se o texto chegar, a ideia diz só "texto chega". Não se inventam gráficos.
+
+3. Primeira hora nos próprios posts, e espaçamento no mesmo dia (pontos 12 e 3). O fio diz para responder a todos os comentários. Isso já tinha sido deixado de lado como regra de volume (secção 2.4). A versão útil é mais estreita: na primeira hora depois de um original ou de uma citação, responder aos comentários que perguntam ou acrescentam alguma coisa, só quando se puder acrescentar um facto ou uma resposta clara. Na amostra de 1 nov a 6 dez isto custa pouco (8 replies no total em 18 originais). Se no mesmo dia saírem um original e uma citação, deixar 2 a 3 horas entre eles. O fio alega que o código da X desconta cada post depois do primeiro no feed de alguém. Trata-se como hipótese, mas o espaçamento é barato e evita que os próprios posts lutem uns com os outros.
+
+**Cadência: não adotar 4 a 5 posts por dia**
+
+O fio descreve 10 a 15 posts por dia, nunca todos de uma vez. Essa cadência não serve esta conta. A auditoria (secção 4) já mostrou o padrão contrário: 15 originais em 4 dias (2 a 5 nov) e depois 3 em 31 dias. O gargalo é a escrita e o fact-check, não a falta de ideias. Tudo é escrito à mão e verificado. Meta realista, inalterada: 1 original por dia útil (5 por semana). Uma citação pode ser o segundo item do dia, com 2 a 3 horas de intervalo. As replies são à parte e não contam para o limiar de 500.000 impressões. Só pensar em 2 originais em alguns dias úteis depois de 3 a 4 semanas a cumprir 1 por dia, sem baixar a qualidade.
+
+**O que se deixa cair**
+
+- 10 hooks por ideia: demais para posts curtos. Ficam 3.
+- 10 a 15 posts por dia, e uma meta de 4 a 5 por dia: ver cadência acima.
+- Abrir as mensagens diretas a toda a gente (ponto 10): é uma definição de um minuto, não uma tática de conteúdo, e neste nicho traz spam e esquemas. As brand deals que o autor descreve não são o objetivo desta conta.
+- "Responder a todos os comentários" sem limite: só a versão da primeira hora, e só com valor.
+- Nicho, escrever o que se acompanha de perto, pesos do algoritmo, bookmarks, formatos de outros nichos, pesquisa vs escrita, payouts: já estão nas secções 2.3, 2.4 e 1.
+
+O bloco de 3 hooks e a linha do visual estão também em `templates/post_structure.md`. O relatório semanal passa a registar reposts, visual e a conversa da primeira hora: ver `reports/TEMPLATE.md`.
+
 ---
 
 ## 3. Baseline de @dadefuga_ (dados públicos, 6 dez 2026)
@@ -204,7 +234,7 @@ Dados em falta (não inventados):
 
 O template completo está em `templates/post_structure.md`. Regras fixas: sem ponto e vírgula, sem travessão longo, sem hashtags, sem emojis, sem URLs nos posts normais, nunca um domínio de projeto por extenso (usar o handle), sem política, sem aconselhamento financeiro, sem promessas de resultados. A maioria dos posts abaixo de 280 caracteres. Sem pedidos de like, follow ou bookmark. A pergunta final é uma pergunta, não uma instrução.
 
-Fazer 3 hooks e ficar com o melhor. Não repetir o mesmo tema ou a mesma formulação no mesmo dia.
+Fazer 3 hooks e ficar com o melhor. Cada ideia de post traz os 3 hooks por escrito, para a pessoa escolher ou reescrever um. Se um visual ajudar, a ideia indica a fonte pública e o que ela mostra. Se o texto chegar, diz só "texto chega". Não repetir o mesmo tema ou a mesma formulação no mesmo dia. Se no mesmo dia saírem um original e uma citação, deixar 2 a 3 horas entre eles. Ver secção 2.5.
 
 Dois exemplos curtos, com fontes, estão em `examples/posts.md`. São estruturas para a pessoa seguir ao escrever, não texto para copiar sem rever. Antes de publicar: voltar a verificar a fonte no momento.
 
@@ -270,7 +300,7 @@ O destino público dos relatórios é `reports/weekly_YYYY-MM-DD.md`, a partir d
 
 1. Medir o progresso para o Original Content Rewards sem inventar nada. Se faltar um número, escrever "sem dados".
 2. Comparar cada post com a mediana de originais (78 impressões, 1 nov a 6 dez 2026), não com outras contas.
-3. Tabela por post: data e hora, tipo de hook, formato, impressões, likes, replies, bookmarks, e bookmarks e replies por 1.000 impressões.
+3. Tabela por post: data e hora, tipo de hook, formato, visual (sim/não), impressões, likes, replies, reposts, bookmarks, e bookmarks e replies por 1.000 impressões. Numa linha à parte: comentários na primeira hora nos originais da semana, e quantos tiveram resposta com um facto ou uma resposta clara.
 4. Um veredicto por post e uma coisa a mudar na semana seguinte.
 5. Repetir a auditoria dos 5 problemas (cadência, fila, perfil, timing dos replies, nicho). Cada um com prova, correção e o que vigiar.
 6. Vigiar as regras da X: nada de pedidos de engagement, nada de replies em massa, atenção a Community Notes.
