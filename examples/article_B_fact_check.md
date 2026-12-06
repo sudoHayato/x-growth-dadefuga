@@ -2,7 +2,7 @@
 
 Title: How I fact-check a DeFi post before it goes out, with three real corrections
 
-This draft has value in the account's niche and is the safer choice for Original Content Rewards. Confirm every date and number in the placeholders on the day of publication. Examples 2 and 3 come from earlier checks and must be revalidated. No emojis, no hashtags, no promises. A human approves the exact text before it goes out.
+This example has value in the account's niche and is the safer choice for Original Content Rewards. Confirm every date and number in the placeholders on the day of publication. Examples 2 and 3 come from earlier checks and must be revalidated. No emojis, no hashtags, no promises. The account holder writes the final text.
 
 ## Share post
 
@@ -19,7 +19,7 @@ On [DATE] I published [N] posts about crypto and DeFi. Two of them had something
 
 **The honest note**
 
-A Grok Bot helps me draft and check. I approve every post. It also gets things wrong, so the checklist exists for both of us.
+I use research help to pull sources and to flag when two sources disagree. I write every post myself. The checklist exists because a number can still be wrong, and I want to catch that before the post goes out.
 
 **Correction 1: a domain that became a card**
 
@@ -42,11 +42,11 @@ A lending pool's headline number was $100M in deposits. The more useful number w
 - Confirm it with a second source.
 - Say what isn't confirmed. Out loud, in the post.
 - No advice, no promises, no hype.
-- A human reads the exact text before it goes out.
+- I read the exact text one more time before it goes out.
 
-**What the bot does for me today**
+**What research support looks like today**
 
-It pulls the sources and the numbers, tells me where two sources disagree, and drafts. I decide.
+It pulls the sources and the numbers, and tells me where two sources disagree. I write the post.
 
 **The ending**
 

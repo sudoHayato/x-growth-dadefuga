@@ -1,6 +1,6 @@
 # Example posts
 
-Short drafts in the account's usual style. Re-check every source on the day of publication, and approve the exact text before posting. Do not publish two posts on the same theme on the same day.
+Short posts in the account's usual style, as the account holder writes them. These are structures to follow when writing, not text to copy without a fresh check. Re-check every source on the day of publication. Do not publish two posts on the same theme on the same day.
 
 Character counts below are for the post text only, not the source notes.
 

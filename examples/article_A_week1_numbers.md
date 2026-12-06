@@ -1,20 +1,20 @@
 # Article A (use with care)
 
-Title: How I'm using a Grok Bot to grow @dadefuga_ toward X monetization: week 1 numbers
+Title: Week 1 numbers on @dadefuga_ toward X's Original Content Rewards
 
-This draft is the closest to a "week 1 numbers" Article. It may be read as monetization-focused content, which X can treat as ineligible. Prefer `article_B_fact_check.md` if the goal is qualified impressions.
+This example is the closest to a "week 1 numbers" Article. It may be read as monetization-focused content, which X can treat as ineligible. Prefer `article_B_fact_check.md` if the goal is qualified impressions.
 
-Replace every `[PLACEHOLDER]` with a number pulled from X or Creator Studio on the day of publication. If a number is missing, leave the gap visible. No emojis, no hashtags, no promises. A human approves the exact text before it goes out.
+Replace every `[PLACEHOLDER]` with a number pulled from X or Creator Studio on the day of publication. If a number is missing, leave the gap visible. No emojis, no hashtags, no promises. The account holder writes the final text.
 
 ## Share post (3 lines, no engagement request)
 
 ```
-Week 1 of an experiment: using a Grok Bot to grow @dadefuga_ toward X's Original Content Rewards.
+Week 1 of writing toward X's Original Content Rewards, on @dadefuga_.
 Real numbers, including the ones that look bad.
 Written up here.
 ```
 
-**Banner (if used):** black background, the title in heavy white type on the left, "using a Grok Bot" underneath in gray. No photo.
+**Banner (if used):** black background, the title in heavy white type on the left, "week 1 numbers" underneath in gray. No photo.
 
 ## Body
 
@@ -26,7 +26,7 @@ This is not a story about a result yet. It's day 7 of an experiment, and I'm wri
 
 **The honest note**
 
-No giveaway. No boosted posts. No engagement groups. The bot drafts posts and prepares replies, and I approve the exact text before anything goes out. Nothing is promised here, and X can change the program rules at any time.
+No giveaway. No boosted posts. No engagement groups. I get ideas, angles and sources suggested to me, and I write every post and reply myself. Nothing is promised here, and X can change the program rules at any time.
 
 One honest note: X's own rules say replies don't count toward the impressions threshold, and that asking for likes, replies or bookmarks repeatedly can get an account removed. I'm not doing either.
 
@@ -36,11 +36,11 @@ Between 7 September and 6 December, my 24 original posts got 2,326 impressions c
 
 My best original (388 impressions) was a pinned post about a payment card. My own audience is here for fact-checks about crypto and DeFi, and the profile didn't show that.
 
-**The morning I asked for help**
+**The morning I set the rules**
 
-On [DATE_BRIEF] I gave the bot a short brief. Who I am, how I write (short, no hype, no emojis), what I won't post (politics, financial advice, promises), and one rule: nothing goes out without my OK on the exact text.
+On [DATE_BRIEF] I wrote down how I write (short, no hype, no emojis), what I won't post (politics, financial advice, promises), and one rule: I write every post myself.
 
-The first thing it did was read my last [N] posts and compare each one to my own median, not to other accounts. It found [FINDING_1].
+The first research pass was to read my last [N] posts and compare each one to my own median, not to other accounts. It found [FINDING_1].
 
 **Day by day, with real numbers**
 
@@ -58,22 +58,22 @@ Best post of the week: [POST_SUMMARY], [IMPRESSIONS] impressions. Worst: [POST_S
 
 [ONE SHORT CLOSING LINE ABOUT THE WEEK.]
 
-**What the bot does for me today**
+**What research support looks like today**
 
-- Every morning it brings me [N] posts worth replying to, with a link and a draft. I post the replies myself.
-- It drafts one original post a day, with sources checked twice. I edit it or throw it away.
-- Every Monday it compares my week to my own median.
-- It never posts, likes, follows or replies on its own.
+- Every morning I get [N] posts worth replying to, with a link, a suggested angle and sources. I write and post the replies myself.
+- I also get one original-post idea a day, with sources checked twice. I write it my way, or I throw the idea away.
+- Every Monday I compare my week to my own median.
+- Nothing is posted, liked, followed or replied to on my behalf.
 
 **What I'd copy**
 
 - Measure first. Compare to your own median, not to a big account.
 - Pull numbers from X. Don't type them from memory.
 - Write about what you actually follow. [NICHE] is mine.
-- Keep one human approval on every post.
+- Write every post yourself.
 - Reply early to fresh posts, with a specific question. Don't reply in bulk.
 - Check your pinned post and bio. Make them show what you do.
-- If a draft sounds too perfect, say so. Your voice is the point.
+- If a line sounds too perfect, rewrite it. Your voice is the point.
 
 **The ending**
 

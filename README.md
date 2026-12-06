@@ -1,15 +1,15 @@
 # X growth playbook for @dadefuga_
 
-Public playbook, templates and weekly reports for growing the X account [@dadefuga_](https://x.com/dadefuga_) (crypto, DeFi, AI). Content is human-approved and fact-checked before it goes out.
+Public playbook, templates and weekly reports for growing the X account [@dadefuga_](https://x.com/dadefuga_) (crypto, DeFi, AI). Research and fact-checking support the work. The account holder writes every post and reply in their own way.
 
 This repository is a working reference. It is not financial advice, and it does not publish anything to X by itself.
 
 ## Rules
 
-Every draft follows these rules:
+Every post and reply follows these rules:
 
-- **Human approval** on the exact text of every post and reply before it is published.
-- **Official X API only** for any publication that is not posted by hand. If X's "posted using automated means" rule is a concern, post by hand from the approved draft instead.
+- **The account holder writes the posts.** Research can suggest ideas, angles and sources. The published text is written by the account holder, not generated as final content.
+- **Official X API only** for any publication that is not posted by hand. If X's "posted using automated means" rule is a concern, post by hand instead.
 - **Triple fact-check** every number and claim against primary sources. If a fact cannot be confirmed, leave it out and say so.
 - **Short posts.** Most posts stay under 280 characters. Longer posts only when a short list is worth keeping.
 - **No hype.** No result promises, no price calls, no financial advice.
@@ -46,16 +46,16 @@ Pulled from the public X profile and post metrics on 6 Dec 2026. These are total
 | Path | What belongs here |
 |---|---|
 | `playbooks/` | Working playbooks (starting with December 2026) |
-| `templates/` | Post and reply structures |
+| `templates/` | Post and reply structures the account holder follows when writing |
 | `checklists/` | Fact-check checklist used before anything goes out |
-| `examples/` | Article drafts (with placeholders) and short post examples |
+| `examples/` | Article examples (with placeholders) and short posts in the account's style |
 | `reports/` | Weekly reports (`weekly_YYYY-MM-DD.md`) |
 | `logs/` | Aggregated, non-personal logs of public original posts |
 
-## How a draft is prepared
+## How a post is prepared
 
 1. A trends pass collects fresh topics in the niche.
-2. One original post and a small set of reply candidates are drafted, each with sources.
+2. Ideas, angles and sources are suggested for one original post and a small set of reply candidates.
 3. Numbers and claims are checked against primary sources, then a second source when possible.
-4. The exact text is sent for human approval.
-5. Nothing is published without that approval.
+4. The account holder writes the post or reply in their own way.
+5. Nothing is published on the account holder's behalf.
