@@ -2,7 +2,7 @@
 
 Latest snapshot of the bots and routines behind the growth of @dadefuga_. Research suggests ideas, angles and sources. The account holder writes every post and reply.
 
-Updated: 2026-12-07 10:25 (Lisbon)
+Updated: 2026-12-09 06:05 (Lisbon)
 
 ```
 GROK BOT HQ — @dadefuga_
@@ -14,6 +14,7 @@ CONTENT / GROWTH
 ● Lote de replies         Ativa · dias úteis 09:30 · máx. 3 ideias · última 7 dez
 ● Radar de replies        Ativa · todos os dias 12:15 · máx. 1 ideia · última corrida registada 4 nov
 ○ Lembretes de reply      Em pausa (desativado para poupar uso)
+● Sponsorship Hunter      Ativa · seg/qua/sex 10:30 · máx. 3 sugestões · 1.ª corrida 9 dez
 
 RESEARCH
 ● Pesquisa Bittensor      Ativa · seg 10:00 · última corrida ok (7 dez)

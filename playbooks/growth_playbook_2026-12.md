@@ -330,4 +330,32 @@ Opções, se se quiser reduzir atrito:
 4. Aplicar os textos da secção 8 só depois de uma decisão explícita. Este documento não altera rotinas por si.
 5. Rever temas ainda úteis (início de dezembro: plano pós-quântico da Solana, entrada da Anthropic no Nasdaq-100, Copilot Fusion, ações tokenizadas na Solana). Ideias ligadas a um evento caducam depressa.
 
+---
+
+## 10. Sponsorship Hunter (9 dez 2026)
+
+Rotina "Sponsorship Hunter @dadefuga_". Procura oportunidades de sponsorship, brand deals, programas de creator, embaixador ou afiliado, e colaborações relevantes para a conta. O foco é crypto, DeFi, IA, tech e finanças onchain, com prioridade a @ether_fi e a plataformas sérias do espaço. Em cada corrida sugere até 3 oportunidades.
+
+**Frequência:** segunda, quarta e sexta, por volta das 10:30 (hora de Lisboa). A primeira corrida é quarta, 9 de dezembro de 2026, por volta das 10:30. Motivo: as oportunidades de sponsorship e os programas para creators não mudam de um dia para o outro. Correr dia sim, dia não evita sugestões repetidas, deixa tempo para um fact-check profundo e mantém baixas as leituras da X.
+
+**Só sugestões.** A pesquisa sugere, a pessoa decide e escreve. Nunca contactar nem enviar mensagens em nome da conta.
+
+**Fact-check obrigatório (todas as verificações, antes de sugerir):**
+
+- O projeto é real e está ativo.
+- O site oficial e a conta oficial da X ligam um ao outro.
+- A oportunidade existe numa página oficial.
+- O projeto está alinhado com o estilo truthful da conta.
+
+**Evitar:** hype, scams, projetos duvidosos, promoções de memecoins ou casinos, política, TradFi e regulação.
+
+**Formato de cada sugestão:**
+
+- Quem é.
+- Porque faz sentido.
+- Possível ângulo de abordagem.
+- Ligação oficial.
+
+**Registo e privacidade:** as oportunidades já sugeridas ficam num registo, consultado em cada corrida, para não repetir a mesma oportunidade nos 30 dias seguintes. Os relatórios detalhados ficam privados, fora deste repositório público. Esta função não mexe em nenhum bot de trading nem em repositórios de trading.
+
 Ver também `templates/`, `checklists/fact_check.md` e `examples/`.
